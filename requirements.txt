@@ -1,0 +1,30 @@
+# Core — always required
+strands-agents>=1.0.0
+anthropic
+# ── Provider extras — install what you need ──
+# Anthropic API (default)
+#   pip install strands-agents[anthropic]
+#   export ANTHROPIC_API_KEY=sk-ant-...
+
+# AWS Bedrock (no API key — needs AWS credentials)
+#   pip install strands-agents          # included by default
+#   aws configure  OR  export AWS_ACCESS_KEY_ID / AWS_SECRET_ACCESS_KEY
+
+# OpenAI via LiteLLM
+#   pip install strands-agents[litellm]
+#   export OPENAI_API_KEY=sk-...
+
+# Google Gemini
+#   pip install strands-agents[gemini]
+#   export GEMINI_API_KEY=...
+
+# Ollama (local, free, no API key)
+#   pip install strands-agents[ollama]
+#   brew install ollama && ollama serve && ollama pull llama3
+
+# Llama API
+#   pip install strands-agents[llamaapi]
+#   export LLAMA_API_KEY=...
+
+# Install ALL provider extras at once:
+#   pip install strands-agents[all]
